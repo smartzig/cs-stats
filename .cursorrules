@@ -66,3 +66,26 @@ SEMPRE executar: `cd cs_stats && python process_manual_data.py`
 6. AI executa `python process_manual_data.py`
 7. AI move imagens para `files/processed/`
 8. Dashboard atualizado automaticamente
+
+## ⚠️ REGRAS DE GIT (IMPORTANTE!)
+
+### NUNCA fazer commit direto na main!
+Sempre criar uma branch antes de fazer alterações:
+```bash
+git checkout main && git pull
+git checkout -b week5-data  # ou fix/nome ou feature/nome
+```
+
+### Após terminar as alterações:
+```bash
+git add -A
+git commit -m "Descrição das alterações"
+git push -u origin nome-da-branch
+```
+
+### Depois: Abrir Pull Request no GitHub para merge na main
+
+### Convenções de branch:
+- `weekX-data` - Nova semana de dados
+- `fix/*` - Correções
+- `feature/*` - Novas funcionalidades

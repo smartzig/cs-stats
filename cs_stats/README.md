@@ -42,6 +42,38 @@ Depois abrir no navegador: **http://localhost:8501**
 
 ---
 
+## 🔀 Contribuindo (Git Workflow)
+
+> ⚠️ **NUNCA faça commits diretamente na branch `main`!**
+
+### Criar uma branch para suas alterações:
+```bash
+# 1. Certifique-se de estar na main atualizada
+git checkout main
+git pull
+
+# 2. Crie uma nova branch
+git checkout -b week5-data       # Para adicionar semana 5
+git checkout -b fix/player-name  # Para corrigir dados
+git checkout -b feature/xyz      # Para novas funcionalidades
+
+# 3. Faça suas alterações...
+
+# 4. Commit e push
+git add -A
+git commit -m "Descrição das alterações"
+git push -u origin nome-da-branch
+
+# 5. Abra um Pull Request no GitHub
+```
+
+### Convenções de nomes de branch:
+- `weekX-data` - Adicionar dados de uma nova semana
+- `fix/*` - Correções de dados ou bugs
+- `feature/*` - Novas funcionalidades
+
+---
+
 # 🤖 PROMPTS PARA O AI ASSISTANT
 
 Copie e cole estes prompts para realizar as tarefas:
