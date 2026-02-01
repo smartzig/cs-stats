@@ -1,0 +1,50 @@
+# CS 1.6 Stats Dashboard - AI Assistant Rules
+
+## Projeto
+Este é um sistema de estatísticas para a liga de CS 1.6 "LAN dos Cotocos".
+
+## Estrutura de Arquivos
+- `cs_stats/` - Código do dashboard
+- `files/to_process/` - NOVAS imagens de screenshots a processar
+- `files/processed/` - Imagens já processadas
+- `cs_stats/data/matches_manual.json` - Banco de dados principal
+
+## Comandos Comuns
+
+### Abrir Dashboard
+```bash
+cd cs_stats && streamlit run app.py --server.headless true
+```
+Depois abrir: http://localhost:8501
+
+### Processar Dados
+```bash
+cd cs_stats && python process_manual_data.py
+```
+
+## Formato de Nomes de Arquivos de Imagem
+`WeekX-YYYY-MM-DD-mapname.jpg`
+Exemplo: `Week5-2026-02-05-de_dust2.jpg`
+
+## Jogadores Conhecidos
+ARTHURGUARANI, babul, crets, Ecko, eterno, filho do edson e hudson,
+kamikaze, Netinho, NILLo, RAGNAR, RUFUS, sid, tomate, vaneide,
+Vegeta, Vanlenda, vantralha
+
+## Ao Processar Novas Imagens
+1. SEMPRE mostrar os dados extraídos em tabela
+2. SEMPRE perguntar confirmação dos nomes antes de salvar
+3. SEMPRE perguntar sobre nicks desconhecidos
+4. Após confirmação, adicionar ao matches_manual.json
+5. Executar process_manual_data.py
+6. Mover imagens para files/processed/
+
+## Formato do JSON (matches_manual.json)
+```json
+{
+  "week": 5, "date": "2026-02-05", "map": "de_dust2",
+  "players": [
+    {"name": "PlayerName", "team": "T", "kills": 30, "deaths": 15}
+  ]
+}
+```

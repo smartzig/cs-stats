@@ -1,0 +1,228 @@
+{
+  "matches": [
+    {
+      "week": 1, "date": "2026-01-08", "map": "de_cache",
+      "players": [
+        {"name": "Ecko", "team": "T", "kills": 37, "deaths": 21},
+        {"name": "filho do edson e hudson", "team": "T", "kills": 31, "deaths": 19},
+        {"name": "RUFUS", "team": "T", "kills": 26, "deaths": 21},
+        {"name": "babul", "team": "T", "kills": 23, "deaths": 17},
+        {"name": "eterno", "team": "T", "kills": 17, "deaths": 21},
+        {"name": "NILLo", "team": "T", "kills": 16, "deaths": 19},
+        {"name": "crets", "team": "CT", "kills": 37, "deaths": 20},
+        {"name": "sid", "team": "CT", "kills": 36, "deaths": 20},
+        {"name": "Netinho", "team": "CT", "kills": 28, "deaths": 22},
+        {"name": "RAGNAR", "team": "CT", "kills": 21, "deaths": 22},
+        {"name": "kamikaze", "team": "CT", "kills": 19, "deaths": 24}
+      ]
+    },
+    {
+      "week": 1, "date": "2026-01-08", "map": "de_dust2",
+      "players": [
+        {"name": "filho do edson e hudson", "team": "T", "kills": 31, "deaths": 17},
+        {"name": "Ecko", "team": "T", "kills": 30, "deaths": 20},
+        {"name": "RUFUS", "team": "T", "kills": 21, "deaths": 22},
+        {"name": "babul", "team": "T", "kills": 20, "deaths": 19},
+        {"name": "eterno", "team": "T", "kills": 19, "deaths": 16},
+        {"name": "NILLo", "team": "T", "kills": 16, "deaths": 19},
+        {"name": "crets", "team": "CT", "kills": 44, "deaths": 18},
+        {"name": "sid", "team": "CT", "kills": 34, "deaths": 22},
+        {"name": "kamikaze", "team": "CT", "kills": 24, "deaths": 25},
+        {"name": "RAGNAR", "team": "CT", "kills": 20, "deaths": 25},
+        {"name": "Netinho", "team": "CT", "kills": 18, "deaths": 22}
+      ]
+    },
+    {
+      "week": 1, "date": "2026-01-08", "map": "de_nuke",
+      "players": [
+        {"name": "Netinho", "team": "T", "kills": 37, "deaths": 18},
+        {"name": "crets", "team": "T", "kills": 32, "deaths": 18},
+        {"name": "sid", "team": "T", "kills": 29, "deaths": 19},
+        {"name": "kamikaze", "team": "T", "kills": 15, "deaths": 19},
+        {"name": "RAGNAR", "team": "T", "kills": 12, "deaths": 21},
+        {"name": "Ecko", "team": "CT", "kills": 28, "deaths": 16},
+        {"name": "RUFUS", "team": "CT", "kills": 26, "deaths": 15},
+        {"name": "filho do edson e hudson", "team": "CT", "kills": 22, "deaths": 17},
+        {"name": "eterno", "team": "CT", "kills": 20, "deaths": 11},
+        {"name": "NILLo", "team": "CT", "kills": 16, "deaths": 18},
+        {"name": "babul", "team": "CT", "kills": 12, "deaths": 17}
+      ]
+    },
+    {
+      "week": 2, "date": "2026-01-15", "map": "de_inferno",
+      "players": [
+        {"name": "crets", "team": "T", "kills": 55, "deaths": 17},
+        {"name": "kamikaze", "team": "T", "kills": 30, "deaths": 23},
+        {"name": "sid", "team": "T", "kills": 24, "deaths": 18},
+        {"name": "Vanlenda", "team": "T", "kills": 22, "deaths": 21},
+        {"name": "Netinho", "team": "T", "kills": 2, "deaths": 5},
+        {"name": "Ecko", "team": "CT", "kills": 30, "deaths": 21},
+        {"name": "RUFUS", "team": "CT", "kills": 29, "deaths": 21},
+        {"name": "babul", "team": "CT", "kills": 23, "deaths": 17},
+        {"name": "eterno", "team": "CT", "kills": 21, "deaths": 18},
+        {"name": "Vegeta", "team": "CT", "kills": 19, "deaths": 22},
+        {"name": "NILLo", "team": "CT", "kills": 10, "deaths": 24}
+      ]
+    },
+    {
+      "week": 2, "date": "2026-01-15", "map": "de_mirage",
+      "players": [
+        {"name": "Ecko", "team": "T", "kills": 33, "deaths": 13},
+        {"name": "RUFUS", "team": "T", "kills": 28, "deaths": 13},
+        {"name": "babul", "team": "T", "kills": 24, "deaths": 11},
+        {"name": "NILLo", "team": "T", "kills": 17, "deaths": 15},
+        {"name": "eterno", "team": "T", "kills": 14, "deaths": 5},
+        {"name": "Vegeta", "team": "T", "kills": 13, "deaths": 13},
+        {"name": "crets", "team": "CT", "kills": 24, "deaths": 18},
+        {"name": "kamikaze", "team": "CT", "kills": 20, "deaths": 19},
+        {"name": "Vanlenda", "team": "CT", "kills": 18, "deaths": 18},
+        {"name": "Netinho", "team": "CT", "kills": 13, "deaths": 16},
+        {"name": "sid", "team": "CT", "kills": 13, "deaths": 17}
+      ]
+    },
+    {
+      "week": 2, "date": "2026-01-15", "map": "de_nuke",
+      "players": [
+        {"name": "sid", "team": "T", "kills": 42, "deaths": 17},
+        {"name": "Netinho", "team": "T", "kills": 31, "deaths": 14},
+        {"name": "kamikaze", "team": "T", "kills": 30, "deaths": 22},
+        {"name": "Vanlenda", "team": "T", "kills": 27, "deaths": 20},
+        {"name": "crets", "team": "T", "kills": 24, "deaths": 18},
+        {"name": "Ecko", "team": "CT", "kills": 38, "deaths": 20},
+        {"name": "babul", "team": "CT", "kills": 22, "deaths": 20},
+        {"name": "Vegeta", "team": "CT", "kills": 18, "deaths": 23},
+        {"name": "RUFUS", "team": "CT", "kills": 15, "deaths": 21},
+        {"name": "eterno", "team": "CT", "kills": 14, "deaths": 20},
+        {"name": "NILLo", "team": "CT", "kills": 12, "deaths": 23}
+      ]
+    },
+    {
+      "week": 2, "date": "2026-01-15", "map": "de_vertigo",
+      "players": [
+        {"name": "babul", "team": "T", "kills": 16, "deaths": 17},
+        {"name": "RUFUS", "team": "T", "kills": 13, "deaths": 16},
+        {"name": "Ecko", "team": "T", "kills": 13, "deaths": 17},
+        {"name": "Vegeta", "team": "T", "kills": 5, "deaths": 16},
+        {"name": "crets", "team": "CT", "kills": 26, "deaths": 7},
+        {"name": "Vanlenda", "team": "CT", "kills": 22, "deaths": 9},
+        {"name": "Netinho", "team": "CT", "kills": 18, "deaths": 8},
+        {"name": "sid", "team": "CT", "kills": 16, "deaths": 9},
+        {"name": "kamikaze", "team": "CT", "kills": 13, "deaths": 11}
+      ]
+    },
+    {
+      "week": 3, "date": "2026-01-22", "map": "de_dust2",
+      "players": [
+        {"name": "filho do edson e hudson", "team": "T", "kills": 13, "deaths": 19},
+        {"name": "RUFUS", "team": "T", "kills": 12, "deaths": 19},
+        {"name": "NILLo", "team": "T", "kills": 11, "deaths": 18},
+        {"name": "Ecko", "team": "T", "kills": 10, "deaths": 17},
+        {"name": "Vegeta", "team": "T", "kills": 6, "deaths": 19},
+        {"name": "vantralha", "team": "CT", "kills": 33, "deaths": 9},
+        {"name": "crets", "team": "CT", "kills": 30, "deaths": 7},
+        {"name": "sid", "team": "CT", "kills": 25, "deaths": 8},
+        {"name": "Netinho", "team": "CT", "kills": 24, "deaths": 12},
+        {"name": "kamikaze", "team": "CT", "kills": 21, "deaths": 13}
+      ]
+    },
+    {
+      "week": 3, "date": "2026-01-22", "map": "de_inferno",
+      "players": [
+        {"name": "crets", "team": "T", "kills": 33, "deaths": 12},
+        {"name": "kamikaze", "team": "T", "kills": 28, "deaths": 16},
+        {"name": "vantralha", "team": "T", "kills": 27, "deaths": 13},
+        {"name": "Netinho", "team": "T", "kills": 24, "deaths": 15},
+        {"name": "sid", "team": "T", "kills": 20, "deaths": 12},
+        {"name": "RUFUS", "team": "CT", "kills": 24, "deaths": 18},
+        {"name": "Ecko", "team": "CT", "kills": 22, "deaths": 19},
+        {"name": "filho do edson e hudson", "team": "CT", "kills": 18, "deaths": 19},
+        {"name": "babul", "team": "CT", "kills": 15, "deaths": 16},
+        {"name": "Vegeta", "team": "CT", "kills": 4, "deaths": 9},
+        {"name": "NILLo", "team": "CT", "kills": 3, "deaths": 21}
+      ]
+    },
+    {
+      "week": 3, "date": "2026-01-22", "map": "de_overpass",
+      "players": [
+        {"name": "filho do edson e hudson", "team": "T", "kills": 30, "deaths": 19},
+        {"name": "Ecko", "team": "T", "kills": 20, "deaths": 19},
+        {"name": "babul", "team": "T", "kills": 19, "deaths": 22},
+        {"name": "RUFUS", "team": "T", "kills": 18, "deaths": 23},
+        {"name": "Vegeta", "team": "T", "kills": 16, "deaths": 20},
+        {"name": "NILLo", "team": "T", "kills": 11, "deaths": 21},
+        {"name": "crets", "team": "CT", "kills": 38, "deaths": 17},
+        {"name": "sid", "team": "CT", "kills": 34, "deaths": 15},
+        {"name": "vantralha", "team": "CT", "kills": 28, "deaths": 20},
+        {"name": "Netinho", "team": "CT", "kills": 27, "deaths": 13},
+        {"name": "kamikaze", "team": "CT", "kills": 24, "deaths": 21}
+      ]
+    },
+    {
+      "week": 4, "date": "2026-01-29", "map": "de_cache",
+      "players": [
+        {"name": "ARTHURGUARANI", "team": "T", "kills": 43, "deaths": 30},
+        {"name": "Ecko", "team": "T", "kills": 40, "deaths": 28},
+        {"name": "babul", "team": "T", "kills": 37, "deaths": 25},
+        {"name": "tomate", "team": "T", "kills": 34, "deaths": 29},
+        {"name": "RUFUS", "team": "T", "kills": 33, "deaths": 34},
+        {"name": "eterno", "team": "T", "kills": 30, "deaths": 22},
+        {"name": "sid", "team": "CT", "kills": 54, "deaths": 23},
+        {"name": "Netinho", "team": "CT", "kills": 44, "deaths": 24},
+        {"name": "kamikaze", "team": "CT", "kills": 39, "deaths": 29},
+        {"name": "vaneide", "team": "CT", "kills": 36, "deaths": 30},
+        {"name": "NILLo", "team": "CT", "kills": 28, "deaths": 30},
+        {"name": "Vegeta", "team": "CT", "kills": 16, "deaths": 27}
+      ]
+    },
+    {
+      "week": 4, "date": "2026-01-29", "map": "de_mirage",
+      "players": [
+        {"name": "vaneide", "team": "T", "kills": 24, "deaths": 15},
+        {"name": "sid", "team": "T", "kills": 22, "deaths": 18},
+        {"name": "Vegeta", "team": "T", "kills": 15, "deaths": 19},
+        {"name": "NILLo", "team": "T", "kills": 12, "deaths": 17},
+        {"name": "Netinho", "team": "T", "kills": 12, "deaths": 19},
+        {"name": "Ecko", "team": "CT", "kills": 26, "deaths": 12},
+        {"name": "babul", "team": "CT", "kills": 23, "deaths": 7},
+        {"name": "tomate", "team": "CT", "kills": 23, "deaths": 11},
+        {"name": "ARTHURGUARANI", "team": "CT", "kills": 18, "deaths": 11},
+        {"name": "RUFUS", "team": "CT", "kills": 13, "deaths": 14},
+        {"name": "eterno", "team": "CT", "kills": 9, "deaths": 11}
+      ]
+    },
+    {
+      "week": 4, "date": "2026-01-29", "map": "de_nuke",
+      "players": [
+        {"name": "RUFUS", "team": "T", "kills": 32, "deaths": 12},
+        {"name": "Ecko", "team": "T", "kills": 27, "deaths": 14},
+        {"name": "ARTHURGUARANI", "team": "T", "kills": 26, "deaths": 18},
+        {"name": "tomate", "team": "T", "kills": 24, "deaths": 12},
+        {"name": "eterno", "team": "T", "kills": 22, "deaths": 10},
+        {"name": "babul", "team": "T", "kills": 21, "deaths": 19},
+        {"name": "sid", "team": "CT", "kills": 29, "deaths": 17},
+        {"name": "vaneide", "team": "CT", "kills": 21, "deaths": 20},
+        {"name": "Netinho", "team": "CT", "kills": 19, "deaths": 20},
+        {"name": "kamikaze", "team": "CT", "kills": 15, "deaths": 21},
+        {"name": "NILLo", "team": "CT", "kills": 12, "deaths": 20},
+        {"name": "Vegeta", "team": "CT", "kills": 11, "deaths": 19}
+      ]
+    },
+    {
+      "week": 4, "date": "2026-01-29", "map": "de_vertigo",
+      "players": [
+        {"name": "Ecko", "team": "T", "kills": 35, "deaths": 15},
+        {"name": "babul", "team": "T", "kills": 30, "deaths": 10},
+        {"name": "ARTHURGUARANI", "team": "T", "kills": 29, "deaths": 17},
+        {"name": "tomate", "team": "T", "kills": 24, "deaths": 14},
+        {"name": "RUFUS", "team": "T", "kills": 24, "deaths": 17},
+        {"name": "eterno", "team": "T", "kills": 14, "deaths": 13},
+        {"name": "kamikaze", "team": "CT", "kills": 26, "deaths": 19},
+        {"name": "vaneide", "team": "CT", "kills": 23, "deaths": 20},
+        {"name": "sid", "team": "CT", "kills": 21, "deaths": 17},
+        {"name": "Netinho", "team": "CT", "kills": 20, "deaths": 19},
+        {"name": "NILLo", "team": "CT", "kills": 11, "deaths": 17},
+        {"name": "Vegeta", "team": "CT", "kills": 9, "deaths": 21}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# CS 1.6 Stats Dashboard Dependencies
+# Install: pip install -r requirements.txt
+
+# Web Dashboard
+streamlit>=1.28.0
+
+# Data Processing
+pandas>=2.0.0
+
+# Charts
+plotly>=5.18.0

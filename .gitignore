@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+cs_stats/extracted_data.json
+
+# Keep folder structure but ignore images
+files/processed/*
+!files/processed/.gitkeep
+files/to_process/*
+!files/to_process/.gitkeep
