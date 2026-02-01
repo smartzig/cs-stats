@@ -9,7 +9,12 @@ Este é um sistema de estatísticas para a liga de CS 1.6 "LAN dos Cotocos".
 - `files/processed/` - Imagens já processadas
 - `cs_stats/data/matches_manual.json` - Banco de dados principal
 
-## Comandos Comuns
+## Comandos Importantes
+
+### Após Clonar / Pull
+```bash
+cd cs_stats && python process_manual_data.py
+```
 
 ### Abrir Dashboard
 ```bash
@@ -17,7 +22,7 @@ cd cs_stats && streamlit run app.py --server.headless true
 ```
 Depois abrir: http://localhost:8501
 
-### Processar Dados
+### Processar Dados (após editar matches_manual.json)
 ```bash
 cd cs_stats && python process_manual_data.py
 ```
@@ -36,8 +41,11 @@ Vegeta, Vanlenda, vantralha
 2. SEMPRE perguntar confirmação dos nomes antes de salvar
 3. SEMPRE perguntar sobre nicks desconhecidos
 4. Após confirmação, adicionar ao matches_manual.json
-5. Executar process_manual_data.py
+5. Executar process_manual_data.py para atualizar o dashboard
 6. Mover imagens para files/processed/
+
+## Após Qualquer Alteração de Dados
+SEMPRE executar: `cd cs_stats && python process_manual_data.py`
 
 ## Formato do JSON (matches_manual.json)
 ```json
@@ -48,3 +56,13 @@ Vegeta, Vanlenda, vantralha
   ]
 }
 ```
+
+## Fluxo de Trabalho Padrão
+1. Usuário coloca imagens em `files/to_process/`
+2. AI analisa imagens e extrai dados
+3. AI mostra tabela para confirmação
+4. Usuário confirma/corrige nomes
+5. AI adiciona ao `matches_manual.json`
+6. AI executa `python process_manual_data.py`
+7. AI move imagens para `files/processed/`
+8. Dashboard atualizado automaticamente

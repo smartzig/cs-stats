@@ -10,7 +10,7 @@ cs_stats/
 ├── process_manual_data.py    # Processador de dados
 ├── data/
 │   └── matches_manual.json   # Banco de dados das partidas
-├── extracted_data.json       # Dados processados para o dashboard
+├── extracted_data.json       # Dados processados (gerado)
 └── requirements.txt          # Dependências Python
 
 files/
@@ -18,19 +18,27 @@ files/
 └── processed/               # Imagens já processadas
 ```
 
-## 🚀 Como Usar
+---
 
-### Instalação
+## 🚀 Instalação (Primeira Vez)
+
 ```bash
+# 1. Clonar o repositório
+git clone https://github.com/smartzig/cs-stats.git
+cd cs-stats
+
+# 2. Instalar dependências
 cd cs_stats
 pip install -r requirements.txt
+
+# 3. Gerar dados para o dashboard
+python process_manual_data.py
+
+# 4. Abrir o dashboard
+streamlit run app.py --server.headless true
 ```
 
-### Abrir o Dashboard
-```bash
-cd cs_stats
-streamlit run app.py
-```
+Depois abrir no navegador: **http://localhost:8501**
 
 ---
 
@@ -52,7 +60,7 @@ Processar nova semana de CS 1.6:
 3. Me mostre os dados encontrados em formato de tabela
 4. Me pergunte se os nomes estão corretos antes de salvar
 5. Após minha confirmação, adicione ao data/matches_manual.json
-6. Execute process_manual_data.py
+6. Execute process_manual_data.py para atualizar o dashboard
 7. Mova as imagens para files/processed/
 ```
 
@@ -90,7 +98,9 @@ Verificar jogadores na imagem:
 ## 🌐 ABRIR APLICAÇÃO WEB
 
 ```
-Abrir o dashboard de CS 1.6 no navegador.
+Abrir o dashboard de CS 1.6 no navegador:
+1. Execute: cd cs_stats && streamlit run app.py --server.headless true
+2. Abra http://localhost:8501 no navegador
 ```
 
 ---
@@ -116,6 +126,20 @@ Corrigir dados da partida:
 - Semana: [X]
 - Mapa: [de_xxx]
 - Correção: [descreva o erro e o valor correto]
+
+Após corrigir, execute process_manual_data.py para atualizar o dashboard.
+```
+
+---
+
+## 🔄 ATUALIZAR APÓS PULL
+
+> Use quando baixar atualizações do repositório.
+
+```
+Atualizar dashboard após git pull:
+1. Execute: cd cs_stats && python process_manual_data.py
+2. Reinicie o streamlit se estiver rodando
 ```
 
 ---
